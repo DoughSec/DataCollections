@@ -1,0 +1,15 @@
+{
+    "name": "fizzbuzz",
+    "version": "1.0.0",
+    "description": "FizzBuzz implementation in JavaScript",
+    "main": "js/FizzBuzz.js",
+    "scripts": {
+        "start": "node js/FizzBuzz.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "fizzbuzz"
+    ],
+    "author": "",
+    "license": "ISC"
+}
